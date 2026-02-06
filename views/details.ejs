@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title><%= product.name %></title>
+
+  
+  <link rel="stylesheet" href="/main.css">
+</head>
+<body>
+
+<h1><%= product.name %></h1>
+
+<img src="/image/<%= product.image %>" width="250">
+
+<p>Narxi: <%= product.price %> so‘m</p>
+
+<form action="/products/update/<%= product.id %>" method="POST">
+  <input name="name" value="<%= product.name %>">
+  <input name="price" value="<%= product.price %>">
+  <button>Yangilash</button>
+</form>
+
+<a href="/products">⬅ Orqaga</a>
+
+</body>
+</html>

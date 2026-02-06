@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Burger",
+    "price": 25000,
+    "image": "classic.png"
+  },
+  {
+    "id": 2,
+    "name": "Pizza",
+    "price": 45000,
+    "image": "peperonni.png"
+  },
+  {
+    "id": 1770420863935,
+    "name": "lavash",
+    "price": "27000",
+    "image": "vav"
+  }
+]

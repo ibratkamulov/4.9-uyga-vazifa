@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #f5f5f5;
+  padding: 20px;
+}
+
+/* Sarlavha */
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #e63946;
+}
+
+/* Forma */
+form {
+  max-width: 500px;
+  margin: 0 auto 30px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+form button {
+  width: 100%;
+  padding: 12px;
+  background: #e63946;
+  border: none;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #d62828;
+}
+
+/* Mahsulotlar */
+ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  list-style: none;
+}
+
+li {
+  background: #fff;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+li img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+li b {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+li a {
+  display: inline-block;
+  margin: 6px 5px;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+  color: white;
+  font-size: 14px;
+}
+
+/* Tugmalar */
+li a:first-of-type {
+  background: #457b9d;
+}
+
+li a:first-of-type:hover {
+  background: #1d3557;
+}
+
+li a:last-of-type {
+  background: #e63946;
+}
+
+li a:last-of-type:hover {
+  background: #d62828;
+}
+
+/* Details page */
+p {
+  text-align: center;
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+a {
+  color: #457b9d;
+}
